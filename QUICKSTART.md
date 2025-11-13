@@ -1,153 +1,210 @@
-# Quick Start Guide - MLab Product Sync
+# Quick Start Guide - Mlab Product Collection
 
-Guida rapida per iniziare in 10 minuti.
+## 🚀 Installazione in 3 Passi
 
-## 📋 Prerequisiti
-
-- [ ] Account Google (Gmail)
-- [ ] PrestaShop 8.0+ installato
-- [ ] Accesso al back office PrestaShop
-- [ ] Composer installato sul server
-
-## 🚀 Step 1: Installazione Modulo (2 min)
-
-```bash
-cd modules/mlab_product_sync
-composer install
+### 1️⃣ Installa il Modulo
+```
+1. Vai in PrestaShop > Moduli > Module Manager
+2. Cerca "Mlab Product Collection"
+3. Clicca "Installa"
 ```
 
-Nel back office PrestaShop:
-1. Vai su **Moduli > Module Manager**
-2. Cerca "MLab Product Sync"
-3. Clicca **Installa**
+### 2️⃣ Crea la Tua Prima Collezione
+```
+1. Vai in Moduli > Module Manager > Configura "Mlab Product Collection"
+2. Clicca "Aggiungi Collezione"
+3. Compila:
+   - Nome: "Offerte Speciali"
+   - URL: "offerte-speciali"
+   - Meta Title: "Le Nostre Migliori Offerte"
+   - Meta Description: "Scopri le offerte speciali..."
+4. Carica un'immagine (1200x600px)
+5. Seleziona i prodotti:
+   - 🔍 Usa il campo RICERCA per trovare prodotti velocemente
+   - Digita il nome o ID del prodotto
+   - Tieni premuto Ctrl per selezionare multipli
+   - Premi ESC per vedere tutti i prodotti di nuovo
+6. Attiva lo switch "Active"
+7. Salva
+```
 
-✅ Modulo installato!
+### 3️⃣ Visualizza la Collezione
+```
+Vai all'URL: https://tuosito.com/collection/offerte-speciali
+```
 
-## ☁️ Step 2: Setup Google Cloud (3 min)
+## 📋 Esempio Completo
 
-### A. Crea Progetto
-1. Vai su https://console.cloud.google.com/
-2. Clicca su "Select a project" → "New Project"
-3. Nome: `prestashop-sync`
-4. Clicca "Create"
+### Collezione "Black Friday 2024"
 
-### B. Abilita API
-1. Nel menu laterale: **APIs & Services > Library**
-2. Cerca: "Content API for Shopping"
-3. Clicca **Enable**
+**Nome**: Black Friday 2024
+**URL Rewrite**: black-friday-2024
+**Meta Title**: Black Friday 2024 - Sconti Fino al 70% | Il Tuo Negozio
+**Meta Description**: Approfitta delle offerte Black Friday 2024. Sconti fino al 70% su prodotti selezionati. Spedizione gratuita.
 
-### C. Crea Service Account
-1. Menu: **IAM & Admin > Service Accounts**
-2. **Create Service Account**
-3. Nome: `prestashop-sync`
-4. **Create and Continue** → **Done**
-5. Clicca sul service account appena creato
-6. Tab **Keys** → **Add Key** → **Create new key**
-7. Formato: **JSON** → **Create**
-8. Salva il file scaricato
+**Descrizione**:
+```html
+<h2>Black Friday 2024 - Offerte Imperdibili!</h2>
+<p>Quest'anno il Black Friday è ancora più speciale con sconti fino al 70% sui nostri prodotti migliori.</p>
+<p><strong>Vantaggi:</strong></p>
+<ul>
+  <li>Sconti fino al 70%</li>
+  <li>Spedizione gratuita</li>
+  <li>Reso facile entro 30 giorni</li>
+</ul>
+```
 
-✅ Google Cloud configurato!
+**Immagine**: Banner 1200x600px con scritta "Black Friday 2024"
 
-## 🛒 Step 3: Setup Google Merchant Center (3 min)
+**Prodotti**: Seleziona 20-30 prodotti in offerta
 
-### A. Crea Account
-1. Vai su https://merchants.google.com/
-2. Se non hai account, creane uno
-3. Completa setup base negozio
+**URL Finale**: https://tuosito.com/collection/black-friday-2024
 
-### B. Aggiungi Service Account
-1. In GMC: **Settings** (⚙️) → **Account access**
-2. Tab **Users** → **Add user**
-3. Email: copia da file JSON scaricato (`client_email`)
-4. Ruolo: **Admin**
-5. **Invite**
+## 🎯 Casi d'Uso Comuni
 
-### C. Prendi Merchant ID
-Guarda in alto a destra: è il numero tipo `123456789`
+### 1. Collezione Stagionale
+```
+Nome: Primavera Estate 2024
+URL: primavera-estate-2024
+Prodotti: Novità stagione, 30-40 prodotti
+```
 
-✅ Google Merchant Center configurato!
+### 2. Collezione Best Seller
+```
+Nome: I Più Venduti
+URL: piu-venduti
+Prodotti: Top 20 prodotti più venduti
+Aggiornare mensilmente
+```
 
-## ⚙️ Step 4: Configura Modulo (2 min)
+### 3. Collezione Tematica
+```
+Nome: Idee Regalo Natale
+URL: idee-regalo-natale
+Prodotti: Prodotti perfetti per regali
+```
 
-Nel back office PrestaShop:
+### 4. Collezione Brand
+```
+Nome: Collezione Nike
+URL: collezione-nike
+Prodotti: Tutti i prodotti Nike
+```
 
-1. **Moduli > Module Manager**
-2. Cerca "MLab Product Sync"
-3. **Configure**
-4. Compila:
-   - **Enable automatic sync**: ON
-   - **Merchant ID**: (da Step 3C)
-   - **Credentials**: Upload file JSON (da Step 2C)
-5. **Save**
+### 5. Collezione Offerte
+```
+Nome: Super Sconti
+URL: super-sconti
+Prodotti: Prodotti scontati
+Aggiornare settimanalmente
+```
 
-Verifica che tutti gli indicatori siano verdi ✅
+## 🔧 Tips & Tricks
 
-✅ Modulo configurato!
+### 🔍 Ricerca Prodotti (NUOVO!)
+- **Ctrl/Cmd + F**: Focus rapido sul campo ricerca
+- **Digita nome o ID**: Filtra prodotti in tempo reale
+- **ESC**: Pulisci ricerca e mostra tutti i prodotti
+- **Ricerca multipla**: Cerca "nike", seleziona → ESC → cerca "adidas", seleziona
 
-## 🧪 Step 5: Test (1 min)
+### 🖼️ Immagini Perfette
+- **Dimensione**: 1200x600px (proporzione 2:1)
+- **Peso**: Max 500KB
+- **Formato**: JPG ottimizzato
+- **Tool**: TinyPNG.com per compressione
 
-### Opzione A: Test con prodotto esistente
-1. Vai su **Catalog > Products**
-2. Modifica un prodotto
-3. Cambia qualcosa (es. descrizione)
-4. Salva
-5. Vai su GMC: dovrebbe apparire in "Products"
+### 📝 SEO Ottimale
+- **Meta Title**: 50-60 caratteri, include parola chiave
+- **Meta Description**: 150-160 caratteri, call-to-action
+- **URL**: breve, descrittivo, keywords separate da trattini
 
-### Opzione B: Sincronizza tutto
-1. Nella configurazione modulo
-2. Scorri giù fino a "Manual Synchronization"
-3. Clicca **Sync All Products Now**
-4. Verifica messaggio successo
+### 🎨 Design Efficace
+- Usa immagini di qualità per il cover
+- Scrivi descrizioni coinvolgenti
+- Limita a 30-50 prodotti per collezione
+- Organizza prodotti in ordine logico
 
-✅ Test completato!
+### ⚡ Performance
+- Ottimizza immagini prima dell'upload
+- Non esagerare con il numero di collezioni attive
+- Aggiorna solo quando necessario
+- Rimuovi prodotti non disponibili
 
-## ✅ Checklist Finale
+## ❓ FAQ Rapide
 
-Verifica che:
-- [ ] Status in configurazione: tutto verde
-- [ ] Prodotto di test appare in GMC (può richiedere qualche minuto)
-- [ ] Nessun errore nei log PrestaShop
+**Q: Quante collezioni posso creare?**
+A: Illimitate! Ma mantienile organizzate.
 
-## 🎉 Fatto!
+**Q: Posso avere lo stesso prodotto in più collezioni?**
+A: Sì, assolutamente.
 
-Il tuo negozio ora sincronizza automaticamente i prodotti con Google Merchant Center!
+**Q: Come cambio l'ordine dei prodotti?**
+A: L'ordine segue la selezione. Per riordinare, riseleziona i prodotti.
 
-### Cosa succede ora automaticamente:
+**Q: L'immagine è obbligatoria?**
+A: No, ma consigliata per un miglior impatto visivo.
 
-- ✅ Nuovo prodotto creato → Sync a GMC
-- ✅ Prodotto modificato → Update su GMC
-- ✅ Prodotto eliminato → Rimosso da GMC
-- ✅ Quantità cambiata → Disponibilità aggiornata
+**Q: Posso tradurre le collezioni?**
+A: Sì, il modulo supporta tutte le lingue installate.
 
-## 🔧 Troubleshooting Veloce
+**Q: Come disattivo temporaneamente una collezione?**
+A: Clicca sullo switch di stato nella lista collezioni.
 
-### "Service Status: Not Configured"
-➡️ Ricarica il file JSON delle credenziali
+**Q: Posso personalizzare il design?**
+A: Sì, modifica il file views/css/collection.css
 
-### "Permission denied"
-➡️ Verifica che il Service Account sia stato aggiunto come Admin in GMC
+**Q: Come faccio il backup?**
+A: Esporta le tabelle ps_mlab_collection* dal database.
 
-### I prodotti non appaiono in GMC
-➡️ Aspetta 2-3 minuti, poi ricontrolla
-➡️ Verifica che il prodotto sia attivo
-➡️ Controlla che abbia: titolo, descrizione, prezzo, immagine
+## 🆘 Problemi Comuni
 
-### Errori nei prodotti su GMC
-➡️ Clicca sull'errore in GMC per dettagli
-➡️ Aggiungi campi mancanti (EAN13, marca, ecc.)
+### Collezione non visibile
+1. Verifica che sia attiva (switch verde)
+2. Pulisci cache PrestaShop
+3. Verifica URL rewrite (no spazi, no caratteri speciali)
 
-## 📚 Documentazione Completa
+### Immagine non caricata
+1. Verifica permessi directory: `chmod 755 views/img/collections/`
+2. Controlla dimensione max upload in PHP
+3. Usa formato JPG, PNG o GIF
 
-Per maggiori dettagli:
-- **INSTALL.md** - Guida installazione dettagliata
-- **README.md** - Documentazione completa
-- **ARCHITECTURE.md** - Architettura tecnica
-- **MIGRATION_SUMMARY.md** - Riepilogo modifiche
+### Prodotti non appaiono
+1. Verifica che i prodotti siano attivi
+2. Verifica stock disponibile
+3. Pulisci cache
 
-## 💬 Supporto
+### Errore 404
+1. Pulisci cache PrestaShop
+2. Verifica che il modulo sia installato correttamente
+3. Prova a reinstallare il modulo
 
-Problemi? Contatta: tech@mlabfactory.it
+## 📞 Supporto
+
+**Email**: tech@mlabfactory.com
+
+Includi sempre:
+- Versione PrestaShop
+- Descrizione problema
+- Screenshot
+
+## ✅ Checklist Go-Live
+
+Prima di andare in produzione:
+
+- [ ] Modulo installato e testato
+- [ ] Almeno 3 collezioni create
+- [ ] Immagini ottimizzate caricate
+- [ ] Meta tags SEO compilati
+- [ ] URL testate e funzionanti
+- [ ] Design responsive verificato (mobile/tablet)
+- [ ] Cache pulita
+- [ ] Backup database effettuato
+
+## 🎉 Buon Lavoro!
+
+Ora sei pronto per creare collezioni di prodotti straordinarie!
 
 ---
 
-**Buon lavoro! 🚀**
+**Mlab Product Collection v1.0.0**
+© 2024 MLab Factory - tech@mlabfactory.com

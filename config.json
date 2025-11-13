@@ -1,10 +1,10 @@
 {
-  "name": "mlab_product_sync",
-  "displayName": "MLab Product Sync",
-  "version": "1.0.0",
-  "description": "Sync products with Google Merchant Center",
+  "name": "mlab_product_collection",
+  "displayName": "MLab Product Collection",
+  "version": "1.1.0",
+  "description": "Create and manage custom product collections with SEO features",
   "author": "mlabfactory",
-  "tab": "back_office_features",
+  "tab": "front_office_features",
   "is_configurable": 1,
   "need_instance": 0,
   "limited_countries": [],
@@ -16,19 +16,17 @@
   },
   "dependencies": [],
   "hooks": [
-    "actionProductAdd",
-    "actionProductUpdate",
-    "actionProductDelete",
-    "actionUpdateQuantity"
+    "displayHeader",
+    "moduleRoutes"
   ],
   "translations": {
     "en": {
-      "displayName": "MLab Product Sync",
-      "description": "Sync products with Google Merchant Center"
+      "displayName": "MLab Product Collection",
+      "description": "Create and manage custom product collections with SEO features"
     },
     "it": {
-      "displayName": "MLab Product Sync",
-      "description": "Sincronizza i prodotti con Google Merchant Center"
+      "displayName": "MLab Product Collection",
+      "description": "Crea e gestisci collezioni di prodotti personalizzate con funzionalità SEO"
     }
   }
 }

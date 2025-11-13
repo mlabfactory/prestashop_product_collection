@@ -1,0 +1,133 @@
+/* Mlab Product Collection - Frontend Styles */
+
+/* Header della collezione (immagine, titolo, descrizione) */
+#mlab-collection-header {
+    margin-bottom: 2rem;
+}
+
+#mlab-collection-header .collection-cover {
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#mlab-collection-header .collection-cover-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 400px;
+}
+
+#mlab-collection-header .collection-description {
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+#mlab-collection-header .collection-description h2,
+#mlab-collection-header .collection-description h3 {
+    margin-top: 1.25rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+#mlab-collection-header .collection-description p {
+    margin-bottom: 1rem;
+}
+
+/* Admin Styles */
+#product-search {
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    transition: border-color 0.3s ease;
+}
+
+#product-search:focus {
+    border-color: #2196F3;
+    box-shadow: 0 0 5px rgba(33, 150, 243, 0.3);
+    outline: none;
+}
+
+#collection-products {
+    height: 300px;
+    border: 2px solid #ddd;
+}
+
+#collection-products option {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#collection-products option:hover {
+    background-color: #f0f0f0;
+}
+
+#collection-products option[selected] {
+    background-color: #2196F3 !important;
+    color: white;
+}
+
+#product-search-info {
+    font-size: 13px;
+    padding: 8px 12px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #mlab-collection-header .collection-cover-image {
+        max-height: 250px;
+    }
+    
+    #mlab-collection-header .collection-description {
+        padding: 1rem;
+    }
+}

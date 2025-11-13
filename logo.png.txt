@@ -1,0 +1,13 @@
+# To create a proper logo.png file, you can:
+# 1. Use an image editor like GIMP, Photoshop, or Canva
+# 2. Create an image with dimensions 57x57 pixels for logo.png
+# 3. Create an image with dimensions 32x32 pixels for logo.gif
+# 
+# The logo should represent "Product Collection" concept
+# - Use colors that match your brand
+# - Keep it simple and recognizable
+# - Export as PNG with transparency
+#
+# Place the files as:
+# - logo.png (57x57px) - for module manager
+# - logo.gif (32x32px) - for older PrestaShop interfaces

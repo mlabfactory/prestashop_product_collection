@@ -3,7 +3,7 @@
     "description": "Prestashop custom module to sync products with Google Merchant Center",
     "autoload": {
         "psr-4": {
-            "MlabPs\\ProductSync\\": "src/"
+            "MlabPs\\ProductCollection\\": "src/"
         }
     },
     "authors": [
